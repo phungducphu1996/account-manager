@@ -1,0 +1,85 @@
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-dark: #060606;
+  --ink: #121212;
+  --surface: #fffae5;
+  --orange: #eb7b26;
+  --yellow: #ffce62;
+  --pink: #fc95b4;
+  --green: #0bc56d;
+  --border-strong: 2px solid #121212;
+  --radius-card: 18px;
+  font-family: 'Clash Display', 'Manrope', sans-serif;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+  height: 100%;
+}
+
+body {
+  color: var(--ink);
+  background-color: var(--bg-dark);
+  background-image:
+    radial-gradient(circle at 15% 10%, rgba(255, 255, 255, 0.06) 0, rgba(255, 255, 255, 0.01) 35%, transparent 36%),
+    radial-gradient(circle at 75% 35%, rgba(255, 255, 255, 0.05) 0, rgba(255, 255, 255, 0.01) 32%, transparent 33%),
+    radial-gradient(circle at 30% 75%, rgba(255, 255, 255, 0.04) 0, rgba(255, 255, 255, 0.01) 30%, transparent 31%),
+    repeating-radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.08) 0 1px, transparent 1px 22px);
+  background-size: 860px 860px, 900px 900px, 760px 760px, 420px 420px;
+}
+
+#app {
+  font-family: 'Clash Display', 'Manrope', sans-serif;
+}
+
+.full-height {
+  min-height: 100vh;
+}
+
+.v-application {
+  background: transparent !important;
+}
+
+.v-main {
+  background: transparent !important;
+}
+
+.v-card {
+  background: var(--surface) !important;
+  border: var(--border-strong);
+  border-radius: var(--radius-card) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28) !important;
+}
+
+.v-btn {
+  border-radius: 14px !important;
+  border: 1.5px solid #111 !important;
+  letter-spacing: 0.03em;
+  font-weight: 600 !important;
+}
+
+.v-btn--variant-text {
+  border-color: transparent !important;
+}
+
+.v-field,
+.v-select .v-field,
+.v-text-field .v-field {
+  border-radius: 14px !important;
+}
+
+.v-data-table,
+.v-table {
+  border-radius: 14px !important;
+  overflow: hidden;
+}
+
+.v-chip {
+  border: 1.5px solid #111 !important;
+  font-weight: 600;
+}
